@@ -249,7 +249,7 @@ Summary:"""
             req = urllib.request.Request(
                 f"{OLLAMA_URL}/api/generate",
                 data=payload,
-                headers={"Content-Type": "application/json"},
+                headers={"Content-Type": "application/json", "ngrok-skip-browser-warning": "1"},
                 method="POST"
             )
             self.send_response(200)
